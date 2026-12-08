@@ -6,7 +6,7 @@
 （`.github/workflows/pages.yml`）が `webapp/` をそのまま GitHub Pages に公開します。
 ビルド工程はありません。
 
-公開先: https://michaeltakuson.github.io/pdf-studio/
+公開先: https://michaeltackson.github.io/pdf-studio/
 
 反映には push から1〜2分かかります。また GitHub Pages はファイルを10分ほどブラウザにキャッシュさせるので、
 更新直後に動きがおかしいときは **Ctrl+F5（強制再読み込み）** をしてください。

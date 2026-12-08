@@ -3,7 +3,7 @@
 ブラウザだけで動く、無料のPDF編集アプリです。インストール不要、サーバーなし。
 開いたPDFは**その端末のブラウザの中だけで処理され、どこにも送信されません。**
 
-**使う → https://michaeltakuson.github.io/pdf-studio/**
+**使う → https://michaeltackson.github.io/pdf-studio/**
 
 | 文書 | 内容 |
 |---|---|
